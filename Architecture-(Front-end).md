@@ -1,4 +1,4 @@
-# Tuxboard Frontend
+# Front-end
 
 #### TL;DR (summary)
 * Utilizes ASP.NET Core ViewComponents
