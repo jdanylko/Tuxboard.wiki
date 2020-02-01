@@ -9,7 +9,7 @@
 - Architecture
 
   - [Overview](Architecture-(Overview))
-  - [Front End](Architecture (Front-end))
+  - [Front End](Architecture-(Front-end))
   - Middle tier
   - Backend
 
