@@ -5,7 +5,7 @@ Tuxboard uses SQL Server for it's storage.
 
 ## Schema
 
-![Docs Site](../images/TuxboardSchema.png)
+![Docs Site](https://raw.githubusercontent.com/jdanylko/TuxBoard/master/images/TuxboardSchema.png)
 
 ## Tables
 
