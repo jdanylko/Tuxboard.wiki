@@ -9,6 +9,8 @@
 * SaSS to create modular CSS (minimal since it's essentially a component and leveraged by Bootstrap 4.x)
 * The dialogs are static HTML except for the dialog's modal body which is dynamically loaded on activation. 
   It's simply a placeholder and are located at the bottom of the Home/index.cshtml page.
+* The example starts in the Views/Home/Index.cshtml file with the tuxbar and tuxboard ViewComponents along with the WidgetDialogFrame and ChangeLayoutFrame partials.
+
 
 
 ## Tuxboard ViewComponents
