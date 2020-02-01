@@ -56,4 +56,4 @@
   - Themeing
     - Updating to another theme.
 
-- [FAQ](faqs/overview.md)
+- [FAQ](FAQ)
