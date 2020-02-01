@@ -4,6 +4,15 @@
 **Tuxboard** is a dashboard framework specifically for the ASP.NET Core platform. It was meant to be
 a Lego-style way to build dashboards.
 
+
+#### Features
+
+ * Easily attach a dashboard to your project
+ * Customize dashboards for general audiences (a static dashboard), user-based dashboards, or even role-based dashboards (both dynamic dashboards).
+ * Extend your dashboard by building dynamic or static widgets.
+ * Small, compact code for performance in C# and JavaScript (native JavaScript)
+ * While the Tuxboard uses Bootstrap, easily conform Tuxboard to any CSS Framework.
+
 #### Why build a Dashboard framework
 In my career, I've built a number of dashboards from scratch. 
 As with all projects, each dashboard had pluses and minuses as each project completed.
