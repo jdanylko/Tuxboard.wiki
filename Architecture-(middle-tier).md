@@ -63,12 +63,12 @@ If no default dashboard is available, it won't display a dashboard.
 
 ## Entities
 
-#### Dashboard<br/>
+### Dashboard<br/>
 **Matching table:** Dashboard
 
 Contains one Dashboard per user and contains at least one Tab.
 
-#### DashboardDefault<br/>
+### DashboardDefault<br/>
 **Matching table:** DashboardDefault
 
 When a new person signs in and they don't have a dashboard, 
@@ -80,7 +80,7 @@ Layout which containing LayoutRows and LayoutTypes.
 Think of the DashboardDefault and DashboardDefaultWidget tables 
 as blueprints for future dashboard templates for different types of users.
 
-#### DashboardDefaultWidget<br/>
+### DashboardDefaultWidget<br/>
 **Matching table:** DashboardDefaultWidget
 
 The complement table to DashboardDefault that points to widgets 
@@ -89,14 +89,14 @@ related to the Layout and the placement of the widget in the layout.
 On initial setup of a user, these widgets are copied into the 
 WidgetPlacement table for new users.
 
-#### DashboardTab<br/>
+### DashboardTab<br/>
 **Matching table:** DashboardTab<br/>
 
 Contains one tab per dashboard.
 
 **Note:** Tuxboard is currently limited to one Tab, but the structure can accommodate multiple tabs.
 
-#### Layout<br/>
+### Layout<br/>
 **Matching table:** Layout
 
 Considered a header in a Master/detail relationship w/ LayoutRow.
@@ -106,7 +106,7 @@ Considered a header in a Master/detail relationship w/ LayoutRow.
 
 The Layout table is a 1-to-1 relationship with a DashboardTab (translation: a DashboardTab contains one Layout with multiple LayoutRows)
 
-#### LayoutRow<br/>
+### LayoutRow<br/>
 **Matching table:** LayoutRow
 
 Stores a list of rows. 
@@ -114,14 +114,14 @@ Stores a list of rows.
 Each row is defined by a LayoutType.
 
 
-#### LayoutType<br/>
+### LayoutType<br/>
 **Matching table:** LayoutType
 
 A list of CSS classes to define the columns for each row. This may vary 
 between each CSS Framework you use. Currently, Tuxboard uses Bootstrap 4.x.
 
 
-#### Plan<br/>
+### Plan<br/>
 **Matching table:** Plan
 
 A simple way to include widgets based on a user's plan.
@@ -130,29 +130,29 @@ This was included as merely an example of extending out Tuxboard to use
 personalized dashboards based on a user's role (using Microsoft Identity) 
 or subscription plan (for product-based dashboards).
 
-#### Widget<br/>
+### Widget<br/>
 **Matching table:** Widget
 
 Contains a list of available widgets used in Tuxboard.
 
-#### WidgetDefault<br/>
+### WidgetDefault<br/>
 **Matching table:** WidgetDefault
 
 Contains a list of default settings for a specific widget.
 
 
-#### WidgetDefaultOption<br/>
+### WidgetDefaultOption<br/>
 **Matching table:** WidgetDefaultOption
 
 If a dropdown is used, this is the table storing the options in the Select dropdown.
 
-#### WidgetPlacement<br/>
+### WidgetPlacement<br/>
 **Matching table:** WidgetPlacement
 
 Widget placement entities contain the row and column placement and 
 settings of widgets.
 
-#### WidgetPlan<br/>
+### WidgetPlan<br/>
 **Matching table:** WidgetPlan
 
 The widget plan was included as an example of extending out widgets based on a 
@@ -163,7 +163,7 @@ The WidgetPlan entity associates a Widget with a Plan.
 Another possibility would be to create a WidgetRole entity/table to associate
 a widget to a particular role in Microsoft Identity.
 
-#### WidgetSetting<br/>
+### WidgetSetting<br/>
 **Matching table:** WidgetSetting
 
 For each WidgetPlacement, there is a list of WidgetSettings. These 
