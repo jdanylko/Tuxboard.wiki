@@ -1,6 +1,6 @@
 # Tuxboard Middle tier/Business Logic
 
-![Tuxboard structure](../images/TuxboardLayout.png)
+![Tuxboard Structure](https://raw.githubusercontent.com/jdanylko/TuxBoard/master/images/TuxboardLayout.png)
 
 * Tuxboard uses Entity Framework Core
 * With Entity Framework Core, we attach application-specific data access
