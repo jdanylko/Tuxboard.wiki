@@ -8,7 +8,7 @@
   - FontAwesome 5
   - Web Essentials (for Markdown, Task Runner/Gulp integration, bundler, etc.)
 
-#### Goal
+## Goals
 
 Tuxboard is meant to be as compact and flexible as possible.
 
@@ -27,11 +27,11 @@ When initially started, the project kept three goals in mind moving forward:
 
 * Tuxbar (Red) - Toolbar for Tuxboard dashboards; contains Change Layout, Add Widget, and Status.
 * Dashboard (Blue) - The dashboard itself.
-* Dashboard Tab (Green) - Only one tab is supported at this time; contains one Layout.
-  * Layout - Include in DashboardTab as a property
-* Layout Row (Pink) - The layout row base on the LayoutType.
+* Dashboard Tab (Green) - **Only one tab is supported at this time**; contains one Layout.
+  * Layout - Included in DashboardTab as a property
+* Layout Row (Pink) - Layout Rows define the columns used in a Dashboard Tab. You can have multiple LayoutRows in a Layout, but one Layout in a Dashboard Tab. Each LayoutRow is defined by a Layout Type.
 * Column (Black) - Contains widgets
-* Widget (Light gray) - Small boxes of information pertaining to an application.
+* Widget (Light gray) - Small boxes of information pertaining to the status or functionality of an application.
 * Widget Heading (Orange) - Used for moving widgets on the dashboard.
 * Widget Tools (Cyan) - widget-specific functions and settings.
 
