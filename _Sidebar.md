@@ -1,6 +1,6 @@
 <!-- docs/_sidebar.md -->
 
-- [Overview](README.md)
+- [Overview](Home)
 
 - Getting Started
 
