@@ -61,7 +61,7 @@ a dashboard based on that dashboard structure.
 If no default dashboard is available, it won't display a dashboard.
 
 
-### Entities
+## Entities
 
 #### Dashboard<br/>
 **Matching table:** Dashboard
