@@ -8,46 +8,41 @@
 
 - Architecture
 
-  - [Overview](architecture/overview.md)
-  - [Front End](architecture/frontend.md)
-  - [Middle tier](architecture/middletier.md)
-  - [Backend](architecture/backend.md)
+  - Overview
+  - Front End
+  - Middle tier
+  - Backend
 
 - Tuxbar
 
-  - [Overview](tuxbar/overview.md)
-  - [Placing Tuxbar](tuxbar/addtuxbar.md)
-  - [Existing controls](tuxbar/controls.md)
+  - Overview
+  - Placing Tuxbar
+  - Existing controls
     - Layout Dialog button
     - Add Widget Dialog button
     - Tuxboard Status Message
 
 - Widgets
 
-  - [Overview](widgets/overview.md)
-  - [Widget Types](widgets/widgettypes.md)
-  - [Creating Widgets](widgets/creatingwidgets.md)
-  - [Widget Settings](widgets/widgetsettings.md)
+  - Overview
+  - Widget Types
+  - Creating Widgets
+  - Widget Settings
 
 - Layout/Layout Rows
 
-  - [Overview](layouts/overview.md)
+  - Overview
 
 - Extending Tuxboard
 
-  - [Overview](extending/overview.md)
+  - Overview
   - Custom Widgets
-	- [Dynamic](extending/dynamic.md)
-	- [Static](extending/static.md)
-	- Interactive
-	- Charting (High-Charts?)
-	- Real-time widgets
-	- (SignalR?)
-	- Integrate with HealthChecks for MS (https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/health-checks)
+	- Dynamic
+	- Static
   - Custom Default Dashboards for different users
 	- With default dashboards, just create two new records and point to a particular layout.
   
-  - [Themeing](theming/overview.md)
+  - Themeing
 
 - Exercises
 
