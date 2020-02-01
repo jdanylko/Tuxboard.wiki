@@ -1,10 +1,12 @@
 
- 1. **Why not include MS Identity?**<br/>
+ 1. **Why not include MS Identity?**
+
  It's not included out of the box because of two reasons:
     1. Not everyone uses Identity and may have rolled their own Authorization/Authentication scheme.
     2. Users may not want a user-centric dashboard; Simply display a static dashboard with no interactive widgets.
 
- 2. **Why didn't you use <blah.blah> JavaScript framework?**<br/>
+ 2. **Why didn't you use <blah.blah> JavaScript framework?**
+
     I'll be honest. When initially starting this project, the dashboards I previously built were
 created using native JavaScript. I decided to move forward with native JS for four reasons:
     1. JavaScript is the common denominator for the web so it makes sense to update my library.
