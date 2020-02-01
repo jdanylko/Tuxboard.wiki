@@ -1,0 +1,37 @@
+# Overview
+
+#### Technology Stack
+
+  - ASP.NET Core 3.1 (using C#)
+  - Entity Framework Core 3.1
+  - Bootstrap.native 4.x (w/ NO jQuery)
+  - FontAwesome 5
+  - Web Essentials (for Markdown, Task Runner/Gulp integration, bundler, etc.)
+
+#### Goal
+
+Tuxboard is meant to be as compact and flexible as possible.
+
+When initially started, the project kept three goals in mind moving forward:
+
+  1. **Easy Integration** - Simple enhancement to applications
+  2. **Declarative first, Programmatic second** - The concept of modifying Tuxboard using HTML, CSS, and JavaScript 
+     was more enticing than modifying code, then compiling. However, the option of writing code is available.
+  3. **Extensibility** - Providing simple hooks at the programmatic and database level to speed up
+     custom development requirements.
+
+#### Snapshot of Dashboard components
+
+![Component Layout](../images/TuxboardLayout.png)
+
+* Tuxbar (Red) - Toolbar for Tuxboard dashboards; contains Change Layout, Add Widget, and Status.
+* Dashboard (Blue) - The dashboard itself.
+* Dashboard Tab (Green) - Only one tab is supported at this time; contains one Layout.
+  * Layout - Include in DashboardTab as a property
+* Layout Row (Pink) - The layout row base on the LayoutType.
+* Column (Black) - Contains widgets
+* Widget (Light gray) - Small boxes of information pertaining to an application.
+* Widget Heading (Orange) - Used for moving widgets on the dashboard.
+* Widget Tools (Cyan) - widget-specific functions and settings.
+
+
