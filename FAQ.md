@@ -17,5 +17,5 @@ I'll be honest. When initially starting this project, the dashboards I previousl
        these frameworks, I wanted to keep it lean. **The entire JavaScript for this project is 13.6k.**
   3. It uses most of the latest ES2015 features like fetch and arrow functions so extra 
        libraries aren't required. (sorry IE).
-  4. I found a [Bootstrap library[(https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)
+  4. I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)
 
