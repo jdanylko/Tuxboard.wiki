@@ -22,7 +22,8 @@ When initially started, the project kept three goals in mind moving forward:
 
 #### Snapshot of Dashboard components
 
-![Component Layout](../images/TuxboardLayout.png)
+![Tuxboard Layout](https://raw.githubusercontent.com/jdanylko/TuxBoard/master/images/TuxboardLayout.png)
+
 
 * Tuxbar (Red) - Toolbar for Tuxboard dashboards; contains Change Layout, Add Widget, and Status.
 * Dashboard (Blue) - The dashboard itself.
