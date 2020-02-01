@@ -1,5 +1,3 @@
-# Quick Start
-
 1. **Clone the repository** - You should have an Tuxboard.Core and a Tuxboard.UI inside a Tuxboard solution (tuxboard.sln)
 
 2. **Create the database**
