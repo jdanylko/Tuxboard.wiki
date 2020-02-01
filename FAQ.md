@@ -8,14 +8,14 @@ While Tuxboard accepts a User Id for it's building of default dashboards, it's n
 
 ### 2. **Why didn't you use <blah.blah> JavaScript framework?**
 
-I'll be honest. When initially starting this project, the dashboards I previously built were created using native JavaScript. I decided to move forward with native JS for four reasons:
+I'll be honest. When initially starting this project, the dashboards I previously built were created using native JavaScript. I decided to move forward with native JS for five reasons:
 
   1. JavaScript is the common denominator for the web so it made sense to update my library.
        However, there is one exception I'm considering: TypeScript. At one point, I may move it over to TypeScript, 
        but for now, I decided to keep it simple.
   2. Native JavaScript is small when written well. With the web becoming bloated with all of 
        these frameworks, I wanted to keep it lean. **The entire JavaScript for this project is 13.6k.**
-  3. It uses most of the latest ES2015 features like fetch and arrow functions so extra 
+  3. It uses most of the latest ES2016 features like fetch and arrow functions so extra 
        libraries aren't required. (sorry IE).
   4. I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)
-
+  5. With every single JS framework out there, I'm an expert in none of them. The JavaScript (tuxboard.js) is small enough where a person could fork this repository and work on a Tuxboard.UI.<framework here> version (i.e. Tuxboard.UI.Vue).
