@@ -7,7 +7,7 @@
 methods to the DbContext using extension methods.
 * Asynchronous and Synchronous calls are available.
 
-#### Tuxboard ViewComponents
+## Tuxboard ViewComponents
 
 Each portion of Tuxboard uses ViewComponents for everything HTML. Depending on the ViewComponent,
 each one can cascade down to other related ViewComponents. For example, the Tuxboard ViewComponent calls
@@ -30,7 +30,7 @@ This gives you the ability to structure any component to match your dashboard ne
 There is also a WidgetViewComponent. This is used to render the widget's contents located 
 in /Widgets/&lt;WidgetName&gt;/Default.cshtml.
 
-#### Microsoft Identity Integration
+## Microsoft Identity Integration
 
 Tuxboard doesn't include Microsoft Identity, but can be included with minimal effort. 
 
@@ -171,7 +171,7 @@ widget settings are created/defaulted through the WidgetDefault entity/table.
 
 This collection of WidgetSettings are displayed in the Settings dialog.
 
-
+## Tuxboard Hierarchy
 
     Dashboard
     +-- Dashboard Tab(s)
