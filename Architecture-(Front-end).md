@@ -65,11 +65,10 @@ For building the project, I used Visual Studio 2019 along with:
 
 ## Dialogs
 
-The dialogs used (Add Widget & Change Layout) are included in the Home/index.cshtml at the bottom.
+The dialogs used (Add Widget & Change Layout) are included in the Views/Shared folder called ChangeLayoutFrame.cshtml and WidgetDialogFrame.cshtml.
 On activating each dialog, they load their respective content into the modal body.
 
-Make sure you include these HTML dialogs if you want these
-capabilities avilable in your own projects.
+Make sure you include these HTML dialogs if you want the Tuxbar functionality available in your own projects.
 
 
 ## Files
