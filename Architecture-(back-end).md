@@ -74,21 +74,3 @@ Tuxboard uses SQL Server for it's storage.
     the WidgetSetting table stores the specific settings for a WidgetPlacement on a dashboard 
     while referring to the widget's default settings in the WidgetDefault table.
 
-#### Seeding the Database
-
-If you bring up the Tux.Core project, there is a Merger.tt (T4) file. This file will create 
-Tuxboard seed data for your deployments.
-
-To update your seed data for deployment purposes,
-
-1. In the Data folder under the Tux.Core project/namespace, open the Merger.tt file
-2. On line 19, change the ConnectionString to point to your database containing your default 
-   Tuxboard records.
-3. On line 23, add or remove your list of tables requiring seed data for your deployment.
-4. Once all of your changes are in the T4 template, press CTRL-S to save it. The T4 will 
-   generate a SQL merge file located underneath the T4 file.
-6. Take the generated SQL and append it to the Script.PostDeployment1.sql file in the Tux.Database project
-   under the PostScript folder (Tux.Database\PostScript\Script.PostDeployment1.sql).
-   **IMPORTANT** Make sure you DO NOT delete line 1-27. Replace the code after line 27.
-7. When you compile your Tux.Database project, a .dacpac is automatically generated for deployment.
-
