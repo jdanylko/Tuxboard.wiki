@@ -74,3 +74,20 @@ Tuxboard uses SQL Server for it's storage.
     the WidgetSetting table stores the specific settings for a WidgetPlacement on a dashboard 
     while referring to the widget's default settings in the WidgetDefault table.
 
+## Creating/Seeding the Database
+
+### Currently, Tuxboard defaults to the dbo schema.
+
+To create and seed (create default records) an initial Tuxboard database:
+
+  1. Use a database tool to create a database (you know...like SQL Server Management Studio on localhost?)
+  2. In the Tuxboard.Core/Database folder, run the ***Create.sql*** file to create the default tables and also seed the database.
+  3. If you want to run both separately:
+    1. Line 1-570 is the creation of tables.
+    2. Line 570-EOF is the seeding of data using Merge statements.
+  4. You are done.
+
+  * **If you are adding Tuxboard to an existing database:**
+    1. Change the database name at the top of the Create.sql script
+    2. Run the Create.sql script against your existing table.
+
