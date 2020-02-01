@@ -1,6 +1,6 @@
 <!-- docs/_sidebar.md -->
 
-- [Overview](Home)
+- [Overview](Tuxboard)
 
 - Getting Started
 
