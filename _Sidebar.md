@@ -4,7 +4,6 @@
 
 - Getting Started
 
-  - [Installation](gettingstarted/installation.md)
   - [Quick Start](gettingstarted/quickstart.md)
 
 - Architecture
