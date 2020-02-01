@@ -24,7 +24,7 @@ I'll be honest. When initially starting this project, the dashboards I previousl
 
 Bootstrap has been around for a long time and has become a standard for developers for the ease of use and JavaScript library of UI components.
 
-As I mentioned before, one of my goals for this dashboard framework was to make Tuxboard **declarative, then programmatic**. This means if a change was required in the HTML, CSS, or JavaScript, I wanted the change to happen without compilation of C# code. I wanted NO HTML, CSS, OR JAVASCRIPT IN C# CODE.
+As I mentioned before, [one of my goals](Architecture-(Overview)#goals) for this dashboard framework was to make Tuxboard **declarative, then programmatic**. This means if a change was required in the HTML, CSS, or JavaScript, I wanted the change to happen without compilation of C# code. I wanted NO HTML, CSS, OR JAVASCRIPT IN C# CODE.
 
 With that said, I wanted Tuxboard to be an easy way to swap out a CSS Framework and apply those styles to Widgets and Layouts based on the framework and not rely on any C# code.
 
