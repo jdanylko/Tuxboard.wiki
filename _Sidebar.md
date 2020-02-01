@@ -11,7 +11,7 @@
   - [Overview](Architecture-(Overview))
   - [Front End](Architecture-(Front-end))
   - [Middle tier](Architecture-(middle-tier))
-  - Backend
+  - [Backend](Architecture-(back-end))
 
 - Tuxbar
 
