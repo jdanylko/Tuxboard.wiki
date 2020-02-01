@@ -11,7 +11,7 @@
   It's simply a placeholder and are located at the bottom of the Home/index.cshtml page.
 
 
-#### Tuxboard ViewComponents
+## Tuxboard ViewComponents
 
 Each portion of Tuxboard uses ViewComponents for everything HTML. Depending on the ViewComponent,
 each one can cascade down to other related ViewComponents. For example, the Tuxboard ViewComponent calls
@@ -34,7 +34,7 @@ This gives you the ability to structure any one of the components for specific H
 There is also a WidgetViewComponent. This is used to render the widget's contents located 
 in /Widgets/&lt;WidgetName&gt;/Default.cshtml.
 
-#### Native JavaScript
+## Native JavaScript
 
 tuxboard.js is broken into segments of code to make it more maintainable.
 
@@ -50,20 +50,20 @@ It's broken into 6 parts:
 Depending on your CSS library, whether it's Bootstrap, Foundation, or Skeleton (or 
 whatever the weekly flavor is), match the variables at the top of the tuxboard.js to your HTML/CSS.
 
-#### Native JavaScript Bootstrap 4.x
+## Native JavaScript Bootstrap 4.x
 
 Adding jQuery to a project would [add 82k to the project](https://mathiasbynens.be/demo/jquery-size). 
 Using native JavaScript along with a native Bootstrap makes it a svelte 20k and this provided 
 all of the functionality required for an interactive dashboard.
 
-#### Front-end Tools Used.
+## Front-end Tools Used.
 
 For building the project, I used Visual Studio 2019 along with:
  * **Gulp** - using the Task Runner Explorer (under View -> Other Windows -> Task Runner Explorer)
  * **[Web Essentials](http://vswebessentials.com/)** - Used with Visual Studio; Can't live without it. 
  * **[Productivity Power Tools (2019)](https://marketplace.visualstudio.com/items?itemName=VisualStudioPlatformTeam.ProductivityPowerPack2017)** - Used with Visual Studio; Also, a great collection of extensions.
 
-#### Dialogs
+## Dialogs
 
 The dialogs used (Add Widget & Change Layout) are included in the Home/index.cshtml at the bottom.
 On activating each dialog, they load their respective content into the modal body.
@@ -72,7 +72,7 @@ Make sure you include these HTML dialogs if you want these
 capabilities avilable in your own projects.
 
 
-#### Files
+## Files
 
 **gulpfile.js**
     
