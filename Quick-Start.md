@@ -9,6 +9,6 @@
 4. Run Tuxboard.UI
 
 ## Quick Links
-* Check the Table of Contents on the right for more information about Tuxboard ----------------->
+* Check the Table of Contents on the right for more information about Tuxboard --------->
 * [FAQ](FAQ)
 * [To-Do's](TODOs)
