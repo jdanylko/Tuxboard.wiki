@@ -4,7 +4,7 @@
 
 - Getting Started
 
-  - [Quick Start](quick-start.md)
+  - [Quick Start](quickstart.md)
 
 - Architecture
 
