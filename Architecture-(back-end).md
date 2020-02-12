@@ -78,19 +78,14 @@ Tuxboard uses SQL Server for it's storage.
 
 ### Currently, Tuxboard defaults to the dbo schema.
 
+Since I've upgraded this to EF Migrations, I've removed the database directory with the create.sql script.
+
 To create and seed (create default records) an initial Tuxboard database:
 
- 1. Use a database tool to create a database (you know...like SQL Server Management Studio on localhost?)
- 2. In the Tuxboard.Core/Database folder, run the ***Create.sql*** file to create the default tables and also seed the database.
- 3. If you want to run both separately:
-   1. Line 1-570 is the creation of tables.
-   2. Line 570-EOF is the seeding of data using Merge statements.
- 4. You are done.
+ 1. Confirm the following before creating your database:
+   1. You modified your Connection String in appsettings.json to point to your database.
+   2. In your Package Manager Console, you have the Tuxboard.Core project selected in the dropdown.
+ 2. In the Package Manager Console in Visual Studio, type `Add-Migration Initial`
+ 3. After creating your migration, type `Update-Database` to create your database based on your appsettings.json connectioon string.
+ 4. Run Tuxboard.UI to view the demo.
 
-**If you are adding Tuxboard to an existing database:**
- 1. Change the database name at the top of the Create.sql script
- 2. Run the Create.sql script against your existing table.
-
-**Notes:**
-* The **create.sql** will perform a check to see the tables exist before creating them.
-* **IMPORTANT:** The merge statements are meant to add default records and REMOVE ALL OTHER RECORDS. Don't run this on a full populated database. Only fresh, new tables.
