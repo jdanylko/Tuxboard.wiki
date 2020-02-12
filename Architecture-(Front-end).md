@@ -4,7 +4,7 @@
 * Utilizes ASP.NET Core ViewComponents
 * Uses native JavaScript
 * Uses a [native Bootstrap 4.x JavaScript library](https://thednp.github.io/bootstrap.native/)
-* The primary JavaScript file is located in wwwroot/scripts/tuxboard.js with a common.js file
+* The primary JavaScript file is located in wwwroot/scripts/tuxboard.js
 * Gulp to minify and bundle the JavaScripts and CSS files.
 * SaSS to create modular CSS (minimal since it's essentially a component and leveraged by Bootstrap 4.x)
 * The dialogs are static HTML except for the dialog's modal body which is dynamically loaded on activation. 
