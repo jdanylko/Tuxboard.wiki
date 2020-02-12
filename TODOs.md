@@ -5,5 +5,5 @@ Someone one said [If you're not embarrassed by your first version of your produc
 My list of TODOs include:
 
 * Create two Nuget packages: Tuxboard.Core and Tuxboard.UI. Tuxboard.UI will add a new dashboard to an existing project.
-* Add Entity Framework Migrations to Tuxboard.Core
+* <strike>Add Entity Framework Migrations to Tuxboard.Core</strike>
 * Finish documentation (this wiki)
