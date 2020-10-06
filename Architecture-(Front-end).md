@@ -41,7 +41,7 @@ in /Widgets/&lt;WidgetName&gt;/Default.cshtml.
 
 tuxboard.ts is the entry point for the library and uses a hierarchical approach of each module.
 
-It's broken into 6 folders:
+It's broken into 5 folders:
 
 * **Core** - Required classes.
 * **Extras** - Includes Dialogs and Tuxbar controls
