@@ -8,23 +8,23 @@ While Tuxboard accepts a User Id for it's building of default dashboards, it's n
 
 ### 2. **Why didn't you use <blah.blah> JavaScript framework?**
 
-I'll be honest. When initially starting this project, the dashboards I previously built were created using native JavaScript. I decided to move forward with native JS for five reasons:
+I'll be honest. When I initially started this project, the dashboards were created using native JavaScript (ok, maybe a little bit of jQuery). I decided to move forward with native JS for five reasons:
 
   1. JavaScript is the common denominator for the web so it made sense to update my library.
        However, there is one exception I'm considering: TypeScript. At one point, I may move it over to TypeScript, 
        but for now, I decided to keep it simple.
   2. Native JavaScript is small when written well. With the web becoming bloated with all of 
-       these frameworks, I wanted to keep it lean. **The entire JavaScript for this project is 13.6k.**
+       these frameworks, I wanted to keep it lean.
   3. It uses most of the latest ES2016 features like fetch and arrow functions so extra 
        libraries aren't required. (sorry IE).
-  4. I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)
+  4. <strike>I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)</strike> <br/> Bootstrap 5 is coming and, [by design, it uses vanilla JavaScript](https://hub.packtpub.com/bootstrap-5-to-replace-jquery-with-vanilla-javascript/), no jQuery. This is being used for specific controls in Tuxboard.
   5. With every single JS framework out there, I'm an expert in none of them. The JavaScript (tuxboard.js) is small enough where a person could fork this repository and work on a Tuxboard.UI.<framework here> version (i.e. Tuxboard.UI.Vue).
 
 ### 2. **Why Bootstrap?**
 
-Bootstrap has been around for a long time and has become a standard for developers for the ease of use and JavaScript library of UI components.
+Bootstrap has been around for a long time and has become a standard for developers for the ease of use and JavaScript library of UI components (Tailwind is coming up from the rear though and [is becoming JUST as popular](https://dev.to/thinkster/which-css-framework-should-you-learn-1712)).
 
-As I mentioned before, [one of my goals](Architecture-(Overview)#goals) for this dashboard library was to make Tuxboard **declarative, then programmatic**. This means if a change was required in the HTML, CSS, or JavaScript, I wanted the change to happen without compilation of C# code. I wanted NO HTML, CSS, OR JAVASCRIPT IN C# CODE.
+As I mentioned before, [one of my goals](Architecture-(Overview)#goals) for this dashboard library was to make Tuxboard **declarative, then programmatic**. This means if a change was required in the HTML, CSS, or JavaScript, it could be modified without compilation of C# code. I wanted NO HTML, CSS, OR JAVASCRIPT IN C# CODE.
 
 With that said, I wanted Tuxboard to be an easy way to swap out a CSS library and apply those styles to Widgets and Layouts based on the library and not rely on any C# code.
 
