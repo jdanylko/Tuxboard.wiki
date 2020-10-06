@@ -20,7 +20,7 @@ I'll be honest. When I initially started this project, the dashboards were creat
   4. <strike>I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)</strike> <br/> Bootstrap 5 is coming and, [by design, it uses vanilla JavaScript](https://hub.packtpub.com/bootstrap-5-to-replace-jquery-with-vanilla-javascript/), no jQuery. This is being used for specific controls in Tuxboard.
   5. With every single JS framework out there, I'm an expert in none of them. The JavaScript (tuxboard.js) is small enough where a person could fork this repository and work on a Tuxboard.UI.<framework here> version (i.e. Tuxboard.UI.Vue).
 
-### 2. **Why Bootstrap?**
+### 3. **Why Bootstrap?**
 
 Bootstrap has been around for a long time and has become a standard for developers for the ease of use and JavaScript library of UI components (Tailwind is coming up from the rear though and [is becoming JUST as popular](https://dev.to/thinkster/which-css-framework-should-you-learn-1712)).
 
@@ -29,3 +29,18 @@ As I mentioned before, [one of my goals](Architecture-(Overview)#goals) for this
 With that said, I wanted Tuxboard to be an easy way to swap out a CSS library and apply those styles to Widgets and Layouts based on the library and not rely on any C# code.
 
 Most of the views are represented in each core ViewComponent and Widget layouts.
+
+### 4. **What's the difference between a Widget and a WidgetPlacement?**
+
+A Widget is an HTML Control to be used throughout the Dashboard.
+
+A WidgetPlacement is a reference to a widget with different settings attached to it.
+
+Let's break this down with an example.
+
+An RSS Feed could be a Widget so that users can enter an RSS feed and always see their updated news on the dashboard. Using that widget, a user can add multiple RSS Widgets to their dashboard. Each item on a dashboard is considered a WidgetPlacement referring to a Widget along with it's WidgetSettings.
+
+Think of the WidgetPlacement class as a copy of a widget with personalized settings.
+
+Programmatically, a Widget would be considered the abstract class with the WidgetPlacement as the instance of a Widget.
+
