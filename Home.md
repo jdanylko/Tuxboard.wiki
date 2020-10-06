@@ -11,7 +11,7 @@ a Lego-style way to build dashboards.
  * Customize dashboards for general audiences (a static dashboard), user-based dashboards, or even role-based dashboards (both dynamic dashboards).
  * Extend your dashboard by building dynamic or static widgets.
  * Small, compact code for performance in C# and JavaScript (native JavaScript)
- * While the Tuxboard uses Bootstrap, easily conform Tuxboard to any CSS Framework.
+ * While the Tuxboard uses Bootstrap, you can easily conform Tuxboard to any CSS Framework.
 
 #### Why build a Dashboard library
 In my career, I've built a number of dashboards from scratch. 
