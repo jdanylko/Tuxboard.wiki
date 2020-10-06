@@ -34,13 +34,13 @@ Most of the views are represented in each core ViewComponent and Widget layouts.
 
 A Widget is an HTML Control to be used throughout the Dashboard.
 
-A WidgetPlacement is a reference to a widget with different settings attached to it.
+A WidgetPlacement is a reference to a widget used on a dashboard with personalized settings attached to it.
 
 Let's break this down with an example.
 
-An RSS Feed could be a Widget so that users can enter an RSS feed and always see their updated news on the dashboard. Using that widget, a user can add multiple RSS Widgets to their dashboard. Each item on a dashboard is considered a WidgetPlacement referring to a Widget along with it's WidgetSettings.
+An RSS Feed could be a Widget so that users can enter or select an RSS URL feed and always see their updated news on the dashboard. Using that widget, a user can add multiple RSS Widgets to their dashboard. Every time they add a new RSS Widget, we are using the Widget template to create a WidgetPlacement on the dashboard. Each item on a dashboard is considered a WidgetPlacement referring to a Widget along with it's default WidgetSettings.
 
-Think of the WidgetPlacement class as a copy of a widget with personalized settings.
+Think of a WidgetPlacement class as a copy of a widget with personalized settings.
 
 Programmatically, a Widget would be considered the abstract class with the WidgetPlacement as the instance of a Widget.
 
