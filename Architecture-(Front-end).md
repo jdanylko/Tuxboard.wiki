@@ -44,7 +44,7 @@ tuxboard.ts is the entry point for the library and uses a hierarchical approach 
 It's broken into 5 folders:
 
 * **Core** - Required classes.
-* **Extras** - Includes Dialogs and Tuxbar controls
+* **Extras** - Optional exhancements you may not need, but nice to have (like Dialogs and a Tuxbar)
 * **Models** - Simple models as classes used from Tuxboard API
 * **Services** - JavaScript Fetch calls utilizing a promise-based repository for HTML and API retrieval.
 * **Widgets** - Contains the general template for a widget's toolbar, settings, and placement on a Tuxboard.
