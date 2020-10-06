@@ -2,26 +2,27 @@
 
 #### TL;DR (summary)
 * Utilizes ASP.NET Core ViewComponents
-* Uses native JavaScript
-* Uses a [native Bootstrap 4.x JavaScript library](https://thednp.github.io/bootstrap.native/)
-* The primary JavaScript file is located in wwwroot/scripts/tuxboard.js
-* Gulp to minify and bundle the JavaScripts and CSS files.
-* SaSS to create modular CSS (minimal since it's essentially a component and leveraged by Bootstrap 4.x)
+* Uses native JavaScript through Bootstrap 5 (alpha 1)
+* <strike>Uses a [native Bootstrap 4.x JavaScript library](https://thednp.github.io/bootstrap.native/)</strike>
+* The primary TypeScript file is located in wwwroot/src/tuxboard.ts
+* Gulp to transpile, minify, and bundle the TypeScript and CSS files.
+* SaSS to create modular CSS (minimal since it's essentially a component and leveraged by Bootstrap 5.x)
 * The dialogs are static HTML except for the dialog's modal body which is dynamically loaded on activation. 
   It's simply a placeholder and are located at the bottom of the Home/index.cshtml page.
 * The example starts in the Views/Home/Index.cshtml file with the tuxbar and tuxboard ViewComponents along with the WidgetDialogFrame and ChangeLayoutFrame partials.
+* **Clarification:** This project is meant to be an example of using the server-side Tuxboard.Core library. You can use and enhance the TypeScript in your own projects. If you want to, you could ditch all of this and create an ASP.NET Core WebApi so your Vue/Angular/React application can call dashboard components.
 
 
 
 ## Tuxboard ViewComponents
 
-Each portion of Tuxboard uses ViewComponents for everything HTML. Depending on the ViewComponent,
+Each widget of Tuxboard uses ViewComponents for everything HTML. Depending on the ViewComponent,
 each one can cascade down to other related ViewComponents. For example, the Tuxboard ViewComponent calls
 the LayoutTemplate and the LayoutTemplate calls multiple WidgetTemplates.
 
-The following components use ViewComponents (located in /ViewComponents):
+The following components are ViewComponents (located in /ViewComponents):
 
-  - **Tuxboard** - HTML Template for a Tuxboard dashboard.
+  - **Tuxboard** - HTML Template for a top-level Tuxboard dashboard.
   - **LayoutTemplate** - HTML Template for the layout of the dashboard (called from Tuxboard ViewComponent)
   - **WidgetTemplate** - HTML Template for each Widget on the dashboard (called from the LayoutTemplate ViewComponent)
   - **WidgetSettings** - HTML Template for a Widget's Settings
@@ -36,27 +37,20 @@ This gives you the ability to structure any one of the components for specific H
 There is also a WidgetViewComponent. This is used to render the widget's contents located 
 in /Widgets/&lt;WidgetName&gt;/Default.cshtml.
 
-## Native JavaScript
+## TypeScript
 
-tuxboard.js is broken into segments of code to make it more maintainable.
+tuxboard.ts is the entry point for the library and uses a hierarchical approach of each module.
 
-It's broken into 6 parts:
+It's broken into 6 folders:
 
-* **Variables** - named classes and id's across the dashboard.
-* **Common Functions** - includes jQuery-ish functions
-* **Dashboard behaviors** - drag and drop and click events
-* **Service functions** - using the new fetch function for server-calls.
-* **Add Widget Dialog functions/behaviors** - click events for adding a widget and interacting with the Add Widget dialog using Bootstrap
-* **Change Layout Dialog functions/behaviors** - drag and drop and click events for modifying the dashboard layout.
+* **Core** - Required classes.
+* **Extras** - Includes Dialogs and Tuxbar controls
+* **Models** - Simple models as classes used from Tuxboard API
+* **Services** - JavaScript Fetch calls utilizing a promise-based repository for HTML and API retrieval.
+* **Widgets** - Contains the general template for a widget's toolbar, settings, and placement on a Tuxboard.
 
 Depending on your CSS library, whether it's Bootstrap, Foundation, or Skeleton (or 
 whatever the weekly flavor is), match the variables at the top of the tuxboard.js to your HTML/CSS.
-
-## Native JavaScript Bootstrap 4.x
-
-Adding jQuery to a project would [add 82k to the project](https://mathiasbynens.be/demo/jquery-size). 
-Using native JavaScript along with a native Bootstrap makes it a svelte 20k and this provided 
-all of the functionality required for an interactive dashboard.
 
 ## Front-end Tools Used.
 
@@ -181,11 +175,3 @@ Make sure you include these HTML dialogs if you want the Tuxbar functionality av
       }
     ]
 
-**compilerconfig.js**
-
-    [
-      {
-        "inputFile": "wwwroot/scss/tuxboard.scss",
-        "outputFile": "wwwroot/css/tuxboard.css"
-      }
-    ]
