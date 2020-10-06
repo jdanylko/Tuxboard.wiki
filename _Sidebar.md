@@ -37,9 +37,11 @@
 
   - Overview
   - Custom Widgets
-	- Dynamic
-	- Static
-  - Custom Default Dashboards for different users
+
+    - Dynamic
+    - Static
+    
+  - User-Specific Dashboards
 	- With default dashboards, just create two new records and point to a particular layout.
   
   - Themeing
