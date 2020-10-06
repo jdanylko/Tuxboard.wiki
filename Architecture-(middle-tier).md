@@ -53,7 +53,7 @@ The Dashboard object contains a simple UserId (varchar w/ length of 36).
 In the DashboardService.cs (Tux.Core/Infrastructure/Services), we check to see if there is an
 existing dashboard available for a user.
 
-If the user doesn't have one, it create a default dashboard based on the user's plan.
+If the user doesn't have one, it creates a default dashboard based on the user's plan.
 
 If no plan is attached to a user, it will use the first one in the DasboardDefault table and create
 a dashboard based on that dashboard structure.
@@ -66,7 +66,7 @@ If no default dashboard is available, it won't display a dashboard.
 ### Dashboard<br/>
 **Matching table:** Dashboard
 
-Contains one Dashboard per user and contains at least one Tab.
+Contains one Dashboard per user and contains a single Tab.
 
 ### DashboardDefault<br/>
 **Matching table:** DashboardDefault
@@ -75,7 +75,7 @@ When a new person signs in and they don't have a dashboard,
 this table takes a pre-defined dashboard structure and copies the corresponding records into a new dashboard.
 
 The LayoutId in the DashboardDefault table points to a single record in 
-Layout which containing LayoutRows and LayoutTypes.
+Layout which contains LayoutRows and LayoutTypes.
 
 Think of the DashboardDefault and DashboardDefaultWidget tables 
 as blueprints for future dashboard templates for different types of users.
@@ -184,3 +184,4 @@ This collection of WidgetSettings are displayed in the Settings dialog.
     |                   +-- WidgetDefault
     +-- Dashboard Default
         +-- Dashboard Default Widgets
+
