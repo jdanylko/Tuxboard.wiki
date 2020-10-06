@@ -37,24 +37,24 @@
 
   - Overview
   - Custom Widgets
-
     - Dynamic
     - Static
-    
+    - Role-based Widgets
   - User-Specific Dashboards
-	- With default dashboards, just create two new records and point to a particular layout.
+    - With default dashboards, just create two new records and point to a particular layout.
   
   - Themeing
 
 - Exercises
 
-  - Tuxbar
-    - Add a "Save Layout" button
   - Widgets
     - Build static widgets
     - Build dynamic widgets
+    - Integrate Charting
   - Dashboard
     - Announcements
+  - Tuxbar
+    - Add a "Save Layout" button
   - Themeing
     - Updating to another theme.
 
