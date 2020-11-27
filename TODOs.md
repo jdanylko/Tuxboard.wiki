@@ -9,5 +9,5 @@ My list of TODOs include:
 * <strike>Create two Nuget packages: Tuxboard.Core and Tuxboard.UI. Tuxboard.UI will add a new dashboard to an existing project.</strike>
   <br/>Only have the Tuxboard.Core available with the Tuxboard project as an example.
 * <strike>Add Entity Framework Migrations to Tuxboard.Core</strike>
-* <strike>Convert tuxboard.js to tuxboard.ts (TypeScript)</strike>
+* <strike>Convert tuxboard.js to tuxboard.ts (TypeScript)</strike> (99% done...testing).
 * Finish documentation (this wiki)
