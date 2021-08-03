@@ -2,15 +2,14 @@
 
 #### TL;DR (summary)
 * Utilizes ASP.NET Core ViewComponents
-* Uses native JavaScript through Bootstrap 5 (alpha 1)
+* Uses native JavaScript through Bootstrap 5
 * <strike>Uses a [native Bootstrap 4.x JavaScript library](https://thednp.github.io/bootstrap.native/)</strike>
 * The primary TypeScript file is located in wwwroot/src/tuxboard.ts
 * Gulp to transpile, minify, and bundle the TypeScript and CSS files.
 * SaSS to create modular CSS (minimal since it's essentially a component and leveraged by Bootstrap 5.x)
 * The dialogs are static HTML except for the dialog's modal body which is dynamically loaded on activation. 
   It's simply a placeholder and are located at the bottom of the Home/index.cshtml page.
-* The example starts in the Views/Home/Index.cshtml file with the tuxbar and tuxboard ViewComponents along with the WidgetDialogFrame and ChangeLayoutFrame partials.
-* **Clarification:** This project is meant to be an example of using the server-side Tuxboard.Core library. You can use and enhance the TypeScript in your own projects. If you want to, you could ditch all of this and create an ASP.NET Core WebApi so your Vue/Angular/React application can call dashboard components.
+* **Clarification:** This project is meant to be an example of using the server-side Tuxboard.Core library. You can use and enhance the TypeScript in your own projects. If you want to, you could ditch all of this and create an ASP.NET Core WebApi so your Vue/Angular/React application can call dashboard components. Since I'm not a master of every single JS framework and I don't have a JS Framework preference (Angular, Vue, React, etc), YOU CAN CREATE ANY KIND OF FRONT-END YOU WANT FOR THIS LIBRARY. As a matter of fact, I would see some developers forking this and creating their own front-ends.
 
 
 
@@ -44,7 +43,7 @@ tuxboard.ts is the entry point for the library and uses a hierarchical approach 
 It's broken into 5 folders:
 
 * **Core** - Required classes.
-* **Extras** - Optional exhancements you may not need, but nice to have (like Dialogs and a Tuxbar)
+* **Extras** - Optional enhancements you may not need, but nice to have (like Dialogs and a Tuxbar which is Tuxboard's toolbar)
 * **Models** - Simple models as classes used from Tuxboard API
 * **Services** - JavaScript Fetch calls utilizing a promise-based repository for HTML and API retrieval.
 * **Widgets** - Contains the general template for a widget's toolbar, settings, and placement on a Tuxboard.
@@ -56,8 +55,8 @@ whatever the weekly flavor is), match the variables at the top of the tuxboard.j
 
 For building the project, I used Visual Studio 2019 along with:
  * **Gulp** - using the Task Runner Explorer (under View -> Other Windows -> Task Runner Explorer)
- * **[Web Essentials](http://vswebessentials.com/)** - Used with Visual Studio; Can't live without it. 
- * **[Productivity Power Tools (2019)](https://marketplace.visualstudio.com/items?itemName=VisualStudioPlatformTeam.ProductivityPowerPack2017)** - Used with Visual Studio; Also, a great collection of extensions.
+ <strike>* **[Web Essentials](http://vswebessentials.com/)** - Used with Visual Studio; Can't live without it.</strike>
+ <strike>* **[Productivity Power Tools (2019)](https://marketplace.visualstudio.com/items?itemName=VisualStudioPlatformTeam.ProductivityPowerPack2017)** - Used with Visual Studio; Also, a great collection of extensions.</strike>
 
 ## Dialogs
 
