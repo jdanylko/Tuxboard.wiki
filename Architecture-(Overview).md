@@ -1,5 +1,11 @@
 # Overview
 
+**NOTE:** This repository focuses on the back-end library called Tuxboard.Core. While I created three examples for this repository, these are not the end-all examples. The concept of this repository is to provide an ASP.NET back-end model for dashboards.
+
+Since I'm not a master of every single JS framework and I don't have a JS Framework preference (Angular, Vue, React, etc), YOU CAN CREATE ANY KIND OF FRONT-END YOU WANT FOR THIS LIBRARY.
+
+As a matter of fact, I would see some developers forking this and creating their own front-ends using their favorite JavaScript frameworks.
+
 #### Technology Stack
 
 - Back-end
