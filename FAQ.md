@@ -1,10 +1,12 @@
 
 ### 1. **Why not include MS Identity?**
 
-While Tuxboard accepts a User Id for it's building of default dashboards, it's not included out of the box because of two reasons:
+<strike>While Tuxboard accepts a User Id for it's building of default dashboards, it's not included out of the box because of two reasons:
 
   1. Not everyone uses Identity and may have rolled their own Authorization/Authentication scheme. I've seen User Id's as integers and GUIDs so modifications can be made to accommodate specific requirements.
-  2. Users may not want a user-centric dashboard; Simply display a static dashboard with no interactive widgets or settings.
+  2. Users may not want a user-centric dashboard; Simply display a static dashboard with no interactive widgets or settings.</strike>
+
+I've decided to create one example (UserDashboard) using MS Identity. I built the example to use the commonly-seen "Register/Login" ASP.NET Demo Project. So you can register/login a user and they will be given a dashboard based on defaults ("you get a dashboard, You get a dashboard, and YOU get a dashboard!")
 
 ### 2. **Why didn't you use <blah.blah> JavaScript framework?**
 
@@ -17,7 +19,7 @@ I'll be honest. When I initially started this project, the dashboards were creat
        these frameworks, I wanted to keep it lean.
   3. It uses most of the latest ES2016 features like fetch and arrow functions so extra 
        libraries aren't required. (sorry IE).
-  4. <strike>I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)</strike> <br/> Bootstrap 5 is coming and, [by design, it uses vanilla JavaScript](https://hub.packtpub.com/bootstrap-5-to-replace-jquery-with-vanilla-javascript/), no jQuery. This is being used for specific controls in Tuxboard.
+  4. <strike>I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)</strike> <br/> Bootstrap 5 is coming and, [by design, it uses vanilla JavaScript](https://hub.packtpub.com/bootstrap-5-to-replace-jquery-with-vanilla-javascript/), no jQuery. This is being used for specific controls in Tuxboard (specifically, only the Dropdown and Modal).
   5. With every single JS framework out there, I'm an expert in none of them. The JavaScript (tuxboard.js) is small enough where a person could fork this repository and work on a Tuxboard.UI.<framework here> version (i.e. Tuxboard.UI.Vue).
 
 ### 3. **Why Bootstrap?**
@@ -34,13 +36,11 @@ Most of the views are represented in each core ViewComponent and Widget layouts.
 
 A Widget is an HTML Control to be used throughout the Dashboard.
 
-A WidgetPlacement is a reference to a widget used on a dashboard with personalized settings attached to it.
+A WidgetPlacement is a reference to a widget used on a dashboard with personalized settings attached to it. So essentially, it's a reference to a Widget.
 
 Let's break this down with an example.
 
 An RSS Feed could be a Widget so that users can enter or select an RSS URL feed and always see their updated news on the dashboard. Using that widget, a user can add multiple RSS Widgets to their dashboard. Every time they add a new RSS Widget, we are using the Widget template to create a WidgetPlacement on the dashboard. Each item on a dashboard is considered a WidgetPlacement referring to a Widget along with it's default WidgetSettings.
-
-Think of a WidgetPlacement class as a copy of a widget with personalized settings.
 
 Programmatically, a Widget would be considered the abstract class with the WidgetPlacement as the instance of a Widget.
 
