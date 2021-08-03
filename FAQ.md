@@ -19,7 +19,7 @@ I'll be honest. When I initially started this project, the dashboards were creat
        these frameworks, I wanted to keep it lean.
   3. It uses most of the latest ES2016 features like fetch and arrow functions so extra 
        libraries aren't required. (sorry IE).
-  4. <strike>I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-)</strike> <br/> Bootstrap 5 is coming and, [by design, it uses vanilla JavaScript](https://hub.packtpub.com/bootstrap-5-to-replace-jquery-with-vanilla-javascript/), no jQuery. This is being used for specific controls in Tuxboard (specifically, only the Dropdown and Modal).
+  4. <strike>I found a [Bootstrap library](https://thednp.github.io/bootstrap.native/) written in native JavaScript. ;-) <br/> Bootstrap 5 is coming and, [by design, it uses vanilla JavaScript](https://hub.packtpub.com/bootstrap-5-to-replace-jquery-with-vanilla-javascript/), no jQuery.</strike> [Bootstrap 5 is already here](https://www.getbootstrap.com/)! This is being used for specific controls in Tuxboard (specifically, only the Dropdown and Modal).
   5. With every single JS framework out there, I'm an expert in none of them. The JavaScript (tuxboard.js) is small enough where a person could fork this repository and work on a Tuxboard.UI.<framework here> version (i.e. Tuxboard.UI.Vue).
 
 ### 3. **Why Bootstrap?**
