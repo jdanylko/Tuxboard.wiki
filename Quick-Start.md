@@ -1,7 +1,7 @@
 1. **Clone the repository** - You should have a Tuxboard.Core with three projects:
-* **StaticDashboard** - A simple, static dashboard written with Razor Pages with no user-specific data; Great for a set number of widgets for every user.
-* **UserSpecificDashboard** - User-specific dashboard using ASP.NET MVC Core with Controllers.
-* **UserDashboard** - Another User-specific dashboard using ASP.NET 5 Razor Pages; Uses Microsoft Identity for user-management.
+> * **StaticDashboard** - A simple, static dashboard written with Razor Pages with no user-specific data; Great for a set number of widgets for every user.
+> * **UserSpecificDashboard** - User-specific dashboard using ASP.NET MVC Core with Controllers.
+> * **UserDashboard** - Another User-specific dashboard using ASP.NET 5 Razor Pages; Uses Microsoft Identity for user-management.
 
 2. **Change your ConnectionString** - Point to your new database (in Tuxboard.UI/appsettings.json). It's currently set to localhost and a Tuxboard database.
 
