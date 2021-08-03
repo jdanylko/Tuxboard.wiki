@@ -2,11 +2,15 @@
 
 #### Technology Stack
 
-  - ASP.NET Core 3.1 (using C#)
-  - Entity Framework Core 3.1
-  - <strike>Bootstrap.native 4.x (w/ NO jQuery)</strike> Bootstrap 5 (alpha 1)
+- Back-end
+  - ASP.NET 5 (using C#)
+  - Entity Framework Core 5
+
+- Front-end (mostly for the demos)
+  - <strike>Bootstrap.native 4.x (w/ NO jQuery)</strike> Bootstrap 5
   - FontAwesome 5
-  - Web Essentials (for Markdown, Task Runner/Gulp integration, bundler, etc.)
+  - TypeScript 
+  - <strike>Web Essentials (for Markdown, Task Runner/Gulp integration, bundler, etc.)</strike>
 
 ## Goals
 
@@ -15,7 +19,7 @@ Tuxboard is meant to be as compact and flexible as possible.
 When initially started, the project kept three goals in mind moving forward:
 
   1. **Easy Integration** - Simple enhancement to applications
-  2. **Declarative first, Programmatic second** - The concept of modifying Tuxboard using HTML, CSS, and JavaScript 
+  2. **Declarative first, Programmatic second** - The concept of modifying Tuxboard using HTML, CSS, and JavaScript/TypeScript
      was more enticing than modifying code, then compiling. However, the option of writing code is available.
   3. **Extensibility** - Providing simple hooks at the programmatic and database level to speed up
      custom development requirements.
