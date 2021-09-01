@@ -1,6 +1,6 @@
 Yes, I realize I left some features out, but also realize this was an initial push for January 2020 as a personal goal for me.
 
-Someone one said [If you're not embarrassed by your first version of your product, you've waited too long.](https://twitter.com/reidhoffman/status/847142924240379904)
+Someone once said [If you're not embarrassed by your first version of your product, you've waited too long.](https://twitter.com/reidhoffman/status/847142924240379904)
 
 Well, I'm a little embarrassed, but I'm releasing it to the general public and tackling my To-Do's one at a time.
 
