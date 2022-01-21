@@ -5,20 +5,20 @@
 
 2. **Change your ConnectionString** - Point to your new database (in appsettings.json). It's currently set to localhost and a Tuxboard database. Name your connection setting "TuxboardConfig"
 
-`{
-  "Logging": {
-    "LogLevel": {
-      `"Default": "Information",`
-      `"Microsoft": "Warning",`
-      `"Microsoft.Hosting.Lifetime": "Information"`
-    `}`
-  `},`
-  `"AllowedHosts": "*",`
-  `"TuxboardConfig": {`
-    `"ConnectionString": "Server=localhost;Database=Tuxboard;Trusted_Connection=True;",`
-    `"Schema": "dbo"`
-  `}`
-`}`
+    {
+        "Logging": {
+            "LogLevel": {
+                "Default": "Information",
+                "Microsoft": "Warning",
+                "Microsoft.Hosting.Lifetime": "Information"
+            }
+        },
+        "AllowedHosts": "*",
+        "TuxboardConfig": {
+            "ConnectionString": "Server=localhost;Database=Tuxboard;Trusted_Connection=True;",
+            "Schema": "dbo"
+        }
+    }
 
 3. **Create the database**
    1. In the Package Manager Console in Visual Studio, select the Tuxboard.Core as the project.
