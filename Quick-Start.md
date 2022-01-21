@@ -5,9 +5,9 @@
 
 2. **Change your ConnectionString** - Point to your new database (in appsettings.json). It's currently set to localhost and a Tuxboard database. Name your connection setting "TuxboardConfig"
 
-`{`
-  `"Logging": {`
-    `"LogLevel": {`
+`{
+  "Logging": {
+    "LogLevel": {
       `"Default": "Information",`
       `"Microsoft": "Warning",`
       `"Microsoft.Hosting.Lifetime": "Information"`
