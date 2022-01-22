@@ -5,7 +5,7 @@
     * Microsoft.EntityFrameworkCore.Tools
 
 3. **Change your ConnectionString** - Point to your new database (in appsettings.json). It's currently set to localhost and a Tuxboard database. Change the database to whatever you want. You also have the option of changing the schema. Name your connection setting "TuxboardConfig"
-```
+    ```
     {
         "Logging": {
             "LogLevel": {
@@ -20,12 +20,10 @@
             "Schema": "dbo"
         }
     }
-```
+    ```
 
-4. **Add the Tuxboard DbContext** - We need to specify the Migrations Assembly which is located in our project.
-
-In your Startup.cs, add the Tuxboard DbContext to your ConfigureServices method. Replace "WebApplication4" with your main project name.
-```
+4. **Add the Tuxboard DbContext** - We need to specify the Migrations Assembly which is located in our project. In your Startup.cs, add the Tuxboard DbContext to your ConfigureServices method. Replace "WebApplication4" with your main project name.
+    ```
         public void ConfigureServices(IServiceCollection services)
         {
             var appConfig = new TuxboardConfig();
@@ -45,7 +43,7 @@ In your Startup.cs, add the Tuxboard DbContext to your ConfigureServices method.
             services.AddTransient<IDashboardService, DashboardService>();
             services.AddTransient<ITuxDbContext, TuxDbContext>();
         }
-```
+    ```
 
 5. **Create the database**
    1. Select the Package Manager Console in Visual Studio.
@@ -54,8 +52,8 @@ In your Startup.cs, add the Tuxboard DbContext to your ConfigureServices method.
 
 6. **Add the Dashboard to the Index page** - 
 
-**Index.cshtml.cs**
-```
+    **Index.cshtml.cs**
+    ```
     public class IndexModel : PageModel
     {
         private readonly ILogger<IndexModel> _logger;
@@ -82,71 +80,70 @@ In your Startup.cs, add the Tuxboard DbContext to your ConfigureServices method.
             Dashboard = await _service.GetDashboardAsync(_config);
         }
     }
-```
+    ```
 
-**Index.cshtml** (Paste under the existing DIV)
-```
-<section class="dashboard" id="@Model.Dashboard.DashboardId">
-    @foreach (var tab in Model.Dashboard.Tabs)
-    {
-        foreach (var layout in tab.Layouts)
+    **Index.cshtml** (Paste under the existing DIV)
+    ```
+    <section class="dashboard" id="@Model.Dashboard.DashboardId">
+        @foreach (var tab in Model.Dashboard.Tabs)
         {
-            <div class="dashboard-tab">
+            foreach (var layout in tab.Layouts)
+            {
+                <div class="dashboard-tab">
 
-                @foreach (var row in layout.LayoutRows.OrderBy(e => e.RowIndex))
-                {
-                    <div class="layout-row">
+                    @foreach (var row in layout.LayoutRows.OrderBy(e => e.RowIndex))
+                    {
+                        <div class="layout-row">
 
-                        @foreach (var col in row.GetColumnLayout())
-                        {
-                            <div class="column @col.ColumnClass">
+                            @foreach (var col in row.GetColumnLayout())
+                            {
+                                <div class="column @col.ColumnClass">
 
-                                @foreach (var wp in row.WidgetPlacements.Where(y => y.ColumnIndex == col.Index).OrderBy(e => e.WidgetIndex))
-                                {
-                                    <!-- Widgets -->
-                                    <div class="card @(wp.Collapsed ? "collapsed" : string.Empty)"
-                                         @(Html.Raw(wp.Widget.Moveable ? "draggable=\"true\"" : ""))
-                                         data-id="@wp.WidgetPlacementId">
+                                    @foreach (var wp in row.WidgetPlacements.Where(y => y.ColumnIndex == col.Index).OrderBy(e => e.WidgetIndex))
+                                    {
+                                        <!-- Widgets -->
+                                        <div class="card @(wp.Collapsed ? "collapsed" : string.Empty)"
+                                             @(Html.Raw(wp.Widget.Moveable ? "draggable=\"true\"" : ""))
+                                             data-id="@wp.WidgetPlacementId">
 
-                                        <div class="card-header">
-                                            @wp.GetSettingValueByName("widgettitle")
+                                            <div class="card-header">
+                                                @wp.GetSettingValueByName("widgettitle")
+                                            </div>
+
+                                            <div class="card-body">
+                                                @await Component.InvokeAsync(wp.Widget.Name, Model)
+                                            </div>
+
                                         </div>
-
-                                        <div class="card-body">
-                                            @await Component.InvokeAsync(wp.Widget.Name, Model)
-                                        </div>
-
-                                    </div>
-                                }
-                            </div>
-                        }
-                        <div class="clearfix"></div>
-                    </div>
-                }
-                <div class="clearfix"></div>
-            </div>
+                                    }
+                                </div>
+                            }
+                            <div class="clearfix"></div>
+                        </div>
+                    }
+                    <div class="clearfix"></div>
+                </div>
+            }
         }
-    }
-</section>
-```
+    </section>
+    ```
 
-7. **Add your Widgets**
-By default, there are three widgets in the SQL Server dbo.Widgets table: General Info, HelloWorld, and Sample Table. We need to define those in the project. For now, we'll just create the HelloWorld widget.
+7. **Add your Widgets** - By default, there are three widgets in the SQL Server dbo.Widgets table: General Info, HelloWorld, and Sample Table. We need to define those in the project. For now, we'll just create the HelloWorld widget.
    * Under Pages/Shared, create a folder called Components
    * Create a HelloWorld folder under Components
    * In the HelloWorld folder, create two files:
      * **Default.cshtml**
      * **HelloWorldViewComponent.cs**
 
-**Default.cshtml**
-```
-@model Tuxboard.Core.Infrastructure.Models.WidgetModel
+    **Default.cshtml**
+    ```
+    @model Tuxboard.Core.Infrastructure.Models.WidgetModel
 
-<h4>Hello World Widget</h4>
-```
+    <h4>Hello World Widget</h4>
+    ```
 
-**HelloWorldViewComponent.cs**
-```
+    **HelloWorldViewComponent.cs**
+    ```
     [ViewComponent(Name="helloworld")]
     public class HelloWorldViewComponent : ViewComponent
     {
@@ -157,7 +154,7 @@ By default, there are three widgets in the SQL Server dbo.Widgets table: General
             return View(widgetModel);
         }
     }
-```
+    ```
 
 8. Run the project.
 
