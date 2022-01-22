@@ -87,5 +87,4 @@ To create and seed (create default records) an initial Tuxboard database:
    2. In your Package Manager Console, you have the Tuxboard.Core project selected in the dropdown.
 2. In the Package Manager Console in Visual Studio, type `Add-Migration Initial`
 3. After creating your migration, type `Update-Database` to create your database based on your appsettings.json connection string.
-4. Run Tuxboard.UI to view the demo.
 
