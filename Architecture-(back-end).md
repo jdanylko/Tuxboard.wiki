@@ -75,4 +75,8 @@ Tuxboard uses SQL Server for it's storage.
     while referring to the widget's default settings in the WidgetDefault table.
 
 ## Seeding the database ##
-* When Migrations run, a sample dashboard is created. The Widgets table contains all possible widgets for the dashboard. You can add, update, or remove any widget record you want.
+
+* When Migrations run, a sample dashboard is created based on the TuxDbContext's [SeedData](https://github.com/jdanylko/Tuxboard/blob/master/Tuxboard.Core/Data/Context/TuxDbContext.cs#L409) method.
+
+
+The Widgets table contains all possible widgets for the dashboard. You can add, update, or remove any widget record you want.
