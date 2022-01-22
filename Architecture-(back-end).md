@@ -74,3 +74,5 @@ Tuxboard uses SQL Server for it's storage.
     the WidgetSetting table stores the specific settings for a WidgetPlacement on a dashboard 
     while referring to the widget's default settings in the WidgetDefault table.
 
+## Seeding the database ##
+* When Migrations run, a sample dashboard is created. The Widgets table contains all possible widgets for the dashboard. You can add, update, or remove any widget record you want.
