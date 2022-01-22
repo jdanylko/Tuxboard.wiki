@@ -74,17 +74,3 @@ Tuxboard uses SQL Server for it's storage.
     the WidgetSetting table stores the specific settings for a WidgetPlacement on a dashboard 
     while referring to the widget's default settings in the WidgetDefault table.
 
-## Creating/Seeding the Database
-
-### Currently, Tuxboard defaults to the dbo schema.
-
-Since I've upgraded this to EF Migrations, I've removed the database directory with the create.sql script.
-
-To create and seed (create default records) an initial Tuxboard database:
-
-1. Confirm the following before creating your database:
-   1. You modified your Connection String in appsettings.json to point to your database.
-   2. In your Package Manager Console, you have the Tuxboard.Core project selected in the dropdown.
-2. In the Package Manager Console in Visual Studio, type `Add-Migration Initial`
-3. After creating your migration, type `Update-Database` to create your database based on your appsettings.json connection string.
-
