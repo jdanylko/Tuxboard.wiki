@@ -44,3 +44,18 @@ An RSS Feed could be a Widget so that users can enter or select an RSS URL feed 
 
 Programmatically, a Widget would be considered the abstract class with the WidgetPlacement as the instance of a Widget.
 
+### 5. **Do you have any sample projects?**
+
+Yes, I have three you can look at for inspiration or "how do things work?"
+
+* *StaticDashboard* - This is a simple static dashboard with no dynamic controls.
+* *UserDashboard* - Contains a public dashboard, but when a user logs in (using MS Identity), it displays a personalized dashboard; uses Razor Pages
+* *UserSpecificDashboard* - This is considered the "Kitchen sink" example. It uses MVC Controllers, MS Identity, Rearranging layouts, moving widgets, etc.
+
+### 6. **Why create a static dashboard?**
+
+Over the years, most users aren't looking for the flashy, glitzy features. They want something that works and can be expanded on later.
+
+When I say "static dashboard," this translates to "public dashboard" which can't be modified and is set in stone. If you want a more personalized dashboard, you can add the features later.
+
+Some companies like the static dashboard with default widgets for everyone who visits. (shrug)
