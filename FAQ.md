@@ -13,8 +13,8 @@ I've decided to create one example (UserDashboard) using MS Identity. I built th
 I'll be honest. When I initially started this project, the dashboards were created using native JavaScript (ok, maybe a little bit of jQuery). I decided to move forward with native JS for five reasons:
 
   1. JavaScript is the common denominator for the web so it made sense to update my library.
-       However, there is one exception I'm considering: TypeScript. At one point, I may move it over to TypeScript, 
-       but for now, I decided to keep it simple.
+       However, there is one exception I'm considering: TypeScript. <strike>At one point, I may move it over to TypeScript, 
+       but for now, I decided to keep it simple</strike>. I'm now using TypeScript for the examples.
   2. Native JavaScript is small when written well. With the web becoming bloated with all of 
        these frameworks, I wanted to keep it lean.
   3. It uses most of the latest ES2016 features like fetch and arrow functions so extra 
@@ -50,7 +50,12 @@ Yes, I have three you can look at for inspiration or "how do things work?"
 
 * *StaticDashboard* - This is a simple static dashboard with no dynamic controls.
 * *UserDashboard* - Contains a public dashboard, but when a user logs in (using MS Identity), it displays a personalized dashboard; uses Razor Pages
-* *UserSpecificDashboard* - This is considered the "Kitchen sink" example. It uses MVC Controllers, MS Identity, Rearranging layouts, moving widgets, etc.
+* *UserSpecificDashboard* - This is considered the "Kitchen sink" example. It contains the following:
+    * Uses MVC Controllers
+    * Logging in using MS Identity (from the default MS demo)
+    * Rearranging layouts
+    * Adding, moving, and deleting widgets
+    * An example Tuxbar
 
 ### 6. **Why create a static dashboard?**
 
