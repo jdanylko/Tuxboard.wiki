@@ -21,7 +21,5 @@ Even with existing libraries out there, there really wasn't anything out there f
 
 So the initiative was set to write one.
 
-The developer could start with a simple structure where
-ANY type of dashboard could be generated quickly and 
-provide an easy front-end with
-their own custom widgets and robust layouts.
+The developer could start with a simple structure where ANY type of dashboard could be generated quickly <strike>and provide an easy front-end with their own custom widgets and robust layouts</strike>.
+
