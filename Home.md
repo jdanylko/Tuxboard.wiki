@@ -25,5 +25,5 @@ The developer could start with a simple structure where ANY type of dashboard co
 
 ## Getting Started
 
- * Please check the [Wiki](https://github.com/jdanylko/TuxBoard/wiki) for installation.
- * I'm writing a collection of [Tuxboard posts](https://www.danylkoweb.com/Tuxboard/) on DanylkoWeb.com
+ * Continue through this wiki using the table of contents on the right.
+ * I'm also writing a collection of [Tuxboard posts](https://www.danylkoweb.com/Tuxboard/) on DanylkoWeb.com
