@@ -23,3 +23,7 @@ So the initiative was set to write one.
 
 The developer could start with a simple structure where ANY type of dashboard could be generated quickly <strike>and provide an easy front-end with their own custom widgets and robust layouts</strike>.
 
+## Getting Started
+
+ * Please check the [Wiki](https://github.com/jdanylko/TuxBoard/wiki) for installation.
+ * I'm writing a collection of [Tuxboard posts](https://www.danylkoweb.com/Tuxboard/) on DanylkoWeb.com
