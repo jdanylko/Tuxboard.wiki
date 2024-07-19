@@ -10,4 +10,4 @@ My list of TODOs include:
   <br/>Only have the Tuxboard.Core available with the Tuxboard project as an example.
 * <strike>Add Entity Framework Migrations to Tuxboard.Core</strike>
 * <strike>Convert tuxboard.js to tuxboard.ts (TypeScript)</strike> (99% done...testing).
-* Finish documentation (this wiki)
+* <strike>Finish documentation</strike> (created and documented on [DanylkoWeb.com](https://www.danylkoweb.com/Tuxboard/).
