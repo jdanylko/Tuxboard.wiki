@@ -46,16 +46,22 @@ Programmatically, a Widget would be considered the abstract class with the Widge
 
 ### 5. **Do you have any sample projects?**
 
-Yes, I have three you can look at for inspiration or "how do things work?"
+Yes, I've started building an entire collection of dashboards and blog posts on how to build on each one.
 
-* *StaticDashboard* - This is a simple static dashboard with no dynamic controls.
-* *UserDashboard* - Contains a public dashboard, but when a user logs in (using MS Identity), it displays a personalized dashboard; uses Razor Pages
-* *UserSpecificDashboard* - This is considered the "Kitchen sink" example. It contains the following:
-    * Uses MVC Controllers
-    * Logging in using MS Identity (from the default MS demo)
-    * Rearranging layouts
-    * Adding, moving, and deleting widgets
-    * An example Tuxbar
+I've deleted the old dashboards with new, updated TypeScript/JavaScript examples to complement the blog posts.
+
+The repository is called [Tuxboard.Examples](https://github.com/jdanylko/Tuxboard.Examples) and contains the following examples:
+- **01-SimpleDashboard**<br/>The simplest way to create a static dashboard; VERY basic; no JavaScript with no features ([related post](https://www.danylkoweb.com/Blog/introducing-tuxboard-SY)) <br/><br/>
+- **02-WidgetsExample**<br/>A simple dashboard with a simple widget ([related post](https://www.danylkoweb.com/Blog/dashboard-modularity-TD))<br/><br/>
+- **03-DragWidgets**<br/>Using TypeScript to move Widgets around on the dashboard ([related post](https://www.danylkoweb.com/Blog/moving-widgets-in-tuxboard-TE))<br/><br/>
+- **04-Tuxbar**<br/>Demonstrates how to create a complimentary toolbar for Tuxboard ([related post](https://www.danylkoweb.com/Blog/creating-a-tuxbar-for-tuxboard-TL))<br/><br/>
+- **05-Layout-1**<br/>Create a simple layout dialog so users can adjust how their dashboard is structured ([related post](https://www.danylkoweb.com/Blog/managing-layouts-in-tuxboard-simple-layout-dialog-U2))<br/><br/>
+- **06-Layout-2**<br/>Create an advanced layout dialog for more complex layouts ([related post](https://www.danylkoweb.com/Blog/managing-layouts-in-tuxboard-advanced-layout-dialog-U3))<br/><br/>
+- **07-Add-Widgets**<br/>Create an Add Widget dialog ([related post](https://www.danylkoweb.com/Blog/adding-widgets-with-a-tuxboard-dialog-U4))<br/><br/>
+- **08-Widget-Toolbar**<br/>Adding buttons and dropdown to a widget's header ([related post](https://www.danylkoweb.com/Blog/using-widget-toolbars-or-deleting-widgets-U6))<br/><br/>
+- **09-User-Dashboard**<br/>Create user-specific dashboards when users log in ([related post](https://www.danylkoweb.com/Blog/creating-user-specific-dashboards-U7))<br/><br/>
+
+I'll be creating additional examples based on features and enhancements added to Tuxboard so stay tuned!
 
 ### 6. **Why create a static dashboard?**
 
