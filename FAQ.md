@@ -6,7 +6,9 @@
   1. Not everyone uses Identity and may have rolled their own Authorization/Authentication scheme. I've seen User Id's as integers and GUIDs so modifications can be made to accommodate specific requirements.
   2. Users may not want a user-centric dashboard; Simply display a static dashboard with no interactive widgets or settings.</strike>
 
-Based on everything created through the [Tuxboard.Examples](https://github.com/jdanylko/Tuxboard.Examples) repository, I decided to create a user-based example (09-User-Dashboard) using the commonly-seen "Register/Login" ASP.NET Demo Project using authentication. So you can register/login a user and they will be given a dashboard based on defaults ("you get a dashboard, You get a dashboard, and YOU get a dashboard!")
+Based on everything created through the [Tuxboard.Examples](https://github.com/jdanylko/Tuxboard.Examples) repository, I decided to create a user-based example (09-User-Dashboard) using the commonly-seen "Register/Login" ASP.NET Demo Project using authentication. The companion post is located on [DanylkoWeb.com](https://www.danylkoweb.com/Blog/creating-user-specific-dashboards-U7).
+
+So you can register/login a user and they'll be given a dashboard based on defaults.
 
 ### 2. **Why didn't you use <blah.blah> JavaScript framework?**
 
