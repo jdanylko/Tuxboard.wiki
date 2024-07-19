@@ -1,17 +1,16 @@
 
 ![Tuxboard Example](https://raw.githubusercontent.com/jdanylko/TuxBoard/master/images/TuxboardExample.png)
 
-**Tuxboard** is a dashboard library specifically for the ASP.NET Core platform. It was meant to be
+**Tuxboard** is a lightweight dashboard library specifically for the ASP.NET Core platform. It was meant to be
 a Lego-style way to build dashboards.
 
 
 #### Features
 
  * Easily attach a dashboard to your project
- * Customize dashboards for general audiences (a static dashboard), user-based dashboards, or even role-based dashboards (both dynamic dashboards).
- * Extend your dashboard by building dynamic or static widgets.
- * Small, compact code for performance in C# and JavaScript (native JavaScript)
- * While the Tuxboard uses Bootstrap, you can easily conform Tuxboard to any CSS Framework.
+ * Customize dashboards for general audiences (a static dashboard), user-based dashboards, or even role-based dashboards.
+ * Small, compact code for performance in C# and TypeScript/JavaScript (native JavaScript)
+ * While Tuxboard uses Bootstrap, you can easily conform Tuxboard to any CSS Framework.
 
 #### Why build a Dashboard library
 In my career, I've built a number of dashboards from scratch. 
@@ -25,5 +24,5 @@ The developer could start with a simple structure where ANY type of dashboard co
 
 ## Getting Started
 
- * Continue through this wiki using the table of contents on the right.
- * I'm also writing a collection of [Tuxboard posts](https://www.danylkoweb.com/Tuxboard/) on DanylkoWeb.com
+ * Examples are in a separate repository [Tuxboard.Examples](https://github.com/jdanylko/Tuxboard.Examples)
+ * I'm writing a collection of [Tuxboard posts](https://www.danylkoweb.com/Tuxboard/) on DanylkoWeb.com
